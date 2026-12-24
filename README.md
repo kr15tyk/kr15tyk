@@ -21,6 +21,9 @@ Technical Leader on the Common Criteria team at Cisco. I work on Protection Prof
 **[CC Pulse](https://github.com/kr15tyk/CC-pulse)**<br>
 Checks NIAP, CSfC, and other Common Criteria sources every day and reports what changed on a dashboard. Python.
 
+**[CC Test Plans](https://github.com/kr15tyk/CC_TestPlans)**<br>
+A template repo for NDcPP v3.0e. Keep the SFRs you need and GitHub Actions builds a custom test plan. AsciiDoc.
+
 </td>
 <td width="50%" valign="top">
 
@@ -34,7 +37,7 @@ An independent, sourced record of the WPBL's founding class, the Inaugural 60. J
 **[WoSoLive](https://wosolive.com)**<br>
 Live scores, fixtures, and standings for women's soccer.
 
-**Shufflr**<br>
+**[Shufflr](https://shufflr.cloud)**<br>
 A shuffleboard league management app. The mascot is Frankie the flamingo, full name Francis Flamboyance. React Native, Expo, NestJS.
 
 </td>
