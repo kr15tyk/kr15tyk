@@ -34,10 +34,11 @@ An independent, sourced record of the WPBL's founding class, the Inaugural 60. J
 **[WoSoLive](https://wosolive.com)**<br>
 Live scores, fixtures, and standings for women's soccer.
 
+**Shufflr**<br>
+A shuffleboard league management app. The mascot is Frankie the flamingo, full name Francis Flamboyance. React Native, Expo, NestJS.
+
 </td>
 </tr>
 </table>
-
-**And a third personality:** Shufflr, a shuffleboard league management app with a flamingo named Frankie. React Native, Expo, NestJS.
 
 More at [kristyknowles.com](https://kristyknowles.com)
